@@ -19,10 +19,8 @@ Pull request skal ha denne formen:
 > ## Hva
 > Beskrivelse av hva endringene faktisk gjør.
 >
-> ## Commits
-> - commit-hash: commit-message
-> - commit-hash: commit-message
+> Se [commit-historikken](commits) for detaljer om endringene.
 
 Dersom det ikke er åpenbart fra commitmeldinger og endringer hvorfor en endring er gjort, spør brukeren.
 
-La output være kommandoen som skal kjøres med `gh`-cli for å opprette pull requesten, eller endre den dersom PR allerede eksisterer. Spør brukeren om hen vil kjøre kommandoen.
+La output være kommandoen som skal kjøres med `gh`-cli for å opprette pull requesten, eller endre den dersom PR allerede eksisterer. Spør brukeren interkativt om å kjøre kommandoen.
