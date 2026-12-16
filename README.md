@@ -22,6 +22,10 @@ Oversikten mellom markørene genereres av `pnpm readme:update`.
 
 ## Installere
 
+Installer og aktiver [mise](https://mise.jdx.dev/getting-started.html), og kjør
+`mise install` i repoet for å bruke pnpm-versjonen angitt i `package.json`.
+Node.js versjon 22 eller nyere må også være installert.
+
 For å installere en eller flere skills fra repoet, kjør:
 
 ```shell
